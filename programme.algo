@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Algo>
+    <description courant="Nom EST_DU_TYPE CHAINE" texte="Algorithme permettant de référencer un combattant"/>
+    <extension extnom="inactif"/>
+    <fonction fctcode="" fctetat="inactif"/>
+    <F2 F2defaut="" F2etat="inactif" F2lignes="" F2para=""/>
+    <repere repcode="-10#10#-10#10#2#2" repetat="inactif"/>
+    <param arrondiAuto="vrai" epaisseurLigne="2" epaisseurPoint="2" maxBoucle="500000" nbDecimales="8" totalAffichages="1000" totalBoucles="5000000"/>
+    <item algoitem="FONCTIONS_UTILISEES" code="200#declarationfonctions"/>
+    <item algoitem="VARIABLES" code="100#declarationsvariables">
+        <item algoitem="Victoire EST_DU_TYPE NOMBRE" code="1#NOMBRE#Victoire"/>
+        <item algoitem="Défaite EST_DU_TYPE NOMBRE" code="1#NOMBRE#Défaite"/>
+        <item algoitem="Nul EST_DU_TYPE NOMBRE" code="1#NOMBRE#Nul"/>
+        <item algoitem="Catégorie EST_DU_TYPE CHAINE" code="1#CHAINE#Catégorie"/>
+        <item algoitem="Nom EST_DU_TYPE CHAINE" code="1#CHAINE#Nom"/>
+    </item>
+    <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo">
+        <item algoitem="Victoire PREND_LA_VALEUR 0" code="5#Victoire#0#pasliste"/>
+        <item algoitem="Défaite PREND_LA_VALEUR 0" code="5#Défaite#0#pasliste"/>
+        <item algoitem="Nul PREND_LA_VALEUR 0" code="5#Nul#0#pasliste"/>
+        <item algoitem="AFFICHER &quot;Nom du Combattant&quot;" code="4#Nom du Combattant#1"/>
+        <item algoitem="LIRE Nom" code="2#Nom#pasliste"/>
+        <item algoitem="AFFICHER &quot;Catégorie :&quot;" code="4#Catégorie :#1"/>
+        <item algoitem="LIRE Catégorie" code="2#Catégorie#pasliste"/>
+        <item algoitem="AFFICHER &quot;Nombre Victoire :&quot;" code="4#Nombre Victoire :#1"/>
+        <item algoitem="LIRE Victoire" code="2#Victoire#pasliste"/>
+        <item algoitem="AFFICHER &quot;Nombre Nuls :&quot;" code="4#Nombre Nuls :#1"/>
+        <item algoitem="LIRE Nul" code="2#Nul#pasliste"/>
+        <item algoitem="AFFICHER &quot;Nombre Défaite :&quot;" code="4#Nombre Défaite :#1"/>
+        <item algoitem="LIRE Défaite" code="2#Défaite#pasliste"/>
+        <item algoitem="AFFICHER &quot; Fiche du combattant &quot;" code="4# Fiche du combattant #1"/>
+        <item algoitem="AFFICHER &quot;Nom : &quot;" code="4#Nom : #0"/>
+        <item algoitem="AFFICHER Nom" code="3#Nom#1#pasliste"/>
+        <item algoitem="AFFICHER &quot;Catgégorie : &quot;" code="4#Catgégorie : #0"/>
+        <item algoitem="AFFICHER Catégorie" code="3#Catégorie#1#pasliste"/>
+        <item algoitem="AFFICHER &quot;Palmarès : &quot;" code="4#Palmarès : #0"/>
+        <item algoitem="AFFICHER Victoire" code="3#Victoire#0#pasliste"/>
+        <item algoitem="AFFICHER &quot; - &quot;" code="4# - #0"/>
+        <item algoitem="AFFICHER Nul" code="3#Nul#0#pasliste"/>
+        <item algoitem="AFFICHER &quot; - &quot;" code="4# - #0"/>
+        <item algoitem="AFFICHER Défaite" code="3#Défaite#0#pasliste"/>
+    </item>
+    <item algoitem="FIN_ALGORITHME" code="102#finalgo"/>
+</Algo>
