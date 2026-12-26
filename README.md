@@ -13,3 +13,14 @@ Technologies utilisées :
 - AlgoBox
 - Git
 - GitHub
+  
+Fonctionnement:
+Le programme demande à l'utilisateur de renseigner les informations d'un combattant.
+
+Il récupère ensuite :
+- Son nom et sa catégorie.
+- Son nombre de victoires.
+- Son nombre de matchs nuls.
+- Son nombre de défaites.
+
+Une fois les informations saisies  le programme affiche une fiche récapitulative du combattant avec son palmarès.
