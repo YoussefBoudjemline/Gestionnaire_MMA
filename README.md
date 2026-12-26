@@ -24,3 +24,6 @@ Il récupère ensuite :
 - Son nombre de défaites.
 
 Une fois les informations saisies  le programme affiche une fiche récapitulative du combattant avec son palmarès.
+
+Voici un exemple d'exécution du gestionnaire de combattants MMA :
+<img width="479" height="450" alt="capture_programme" src="https://github.com/user-attachments/assets/f38c46e3-93f6-4194-b71f-21e274cd6d74" />
